@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Renterprise | Party Equipment & Supplies</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#" class="logo-wrapper">
+                <img src="logo.png" alt="Feliz Renterprise Logo" class="nav-logo">
+                <div class="brand-text">
+                    <span class="feliz">Feliz</span>
+                    <span class="renterprise">Renterprise</span>
+                </div>
+            </a>
+
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+
+            <nav class="nav-menu">
+                <a href="#hero" class="nav-link">Home</a>
+                <a href="#catalog" class="nav-link">Catalog</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#contact" class="btn-nav">Contact Us</a>
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero" class="hero">
+        <div class="hero-overlay">
+            <div class="hero-content">
+                <h1>Feliz Renterprise</h1>
+                <p>Your one-stop shop for Tables, Tents, Bouncy Castles, and Custom Decals.</p>
+                <div class="hero-buttons">
+                    <a href="#catalog" class="btn-main">View Rentals</a>
+                    <a href="#contact" class="btn-secondary">Get a Quote</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="catalog" class="section">
+        <div class="container">
+            <h2 class="section-title">Our Equipment</h2>
+
+            <div class="filter-container">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="furniture">Tables & Chairs</button>
+                <button class="filter-btn" data-filter="inflatables">Bouncy Castles</button>
+                <button class="filter-btn" data-filter="tents">Tents</button>
+                <button class="filter-btn" data-filter="decor">Decor & Decals</button>
+            </div>
+
+            <div class="product-grid">
+                <div class="product-card" data-category="furniture">
+                    <div class="img-container">
+                        <img src="https://scontent-ams2-1.xx.fbcdn.net/v/t39.30808-6/483856828_1206106834853443_3009748529900530726_n.jpg?_nc_cat=103&ccb=1-7&_nc_sid=833d8c&_nc_ohc=OkLZsuQf6mEQ7kNvwEcnILT&_nc_oc=AdmhpWjbakwW5nIksn04i0UYBZLHuY_Mg9RC4Wto_7TinDTu0UWPkh62gTNVVJAjdVo&_nc_zt=23&_nc_ht=scontent-ams2-1.xx&_nc_gid=Pc0hw7ITril5ECBcQIw9Sw&oh=00_AfsLOfbx0sgvWicIE0f6H2H_8n8rh-_AikMZxR3ijs8PFA&oe=698DB717" alt="Round Table">
+                    </div>
+                    <div class="product-info">
+                        <h3>60" Round Tables</h3>
+                        <p class="category">Furniture</p>
+                        <p class="desc">Seats 8-10 guests comfortably. Linens available.</p>
+                        <a href="#contact" class="btn-outline">Inquire</a>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="inflatables">
+                    <div class="img-container">
+                        <img src="https://scontent-ams2-1.xx.fbcdn.net/v/t39.30808-6/487517194_1222889973175129_3750486769301678746_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=833d8c&_nc_ohc=uCDkc5wnO8gQ7kNvwHhsN0D&_nc_oc=AdnXoVj6c60qtiWDM_hf5zD8nnW9jUYNDTqSkGIZV4lQeyWmvoOc9WWhoCGXM1u-dZs&_nc_zt=23&_nc_ht=scontent-ams2-1.xx&_nc_gid=dzxpbxd_2z8MZ1NFoY9gGw&oh=00_AfvWnNLCgTGyWJx1NRlVdFt-FxkRwbkXxpgWMRRnCC4Q6A&oe=698DB926" alt="Rainbow Castle">
+                    </div>
+                    <div class="product-info">
+                        <h3>Rainbow Castle</h3>
+                        <p class="category">Inflatables</p>
+                        <p class="desc">13x13 standard bouncer. Perfect for birthdays.</p>
+                        <a href="#contact" class="btn-outline">Inquire</a>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="tents">
+                    <div class="img-container">
+                        <img src="https://www.partytent-online.nl/media/catalog/product/cache/279c7d54f5b5b831366708e2cd2910db/g/r/gri_easy-up_3x3_zwart_met_nieuw_logo_6.webp" alt="White Tent">
+                    </div>
+                    <div class="product-info">
+                        <h3>20x20 High Peak Tent</h3>
+                        <p class="category">Tents</p>
+                        <p class="desc">Elegant black tent providing shade and shelter.</p>
+                        <a href="#contact" class="btn-outline">Inquire</a>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="decor">
+                    <div class="img-container">
+                        <img src="https://scontent-ams2-1.xx.fbcdn.net/v/t51.82787-15/567520525_18010870328796187_6632195180796480911_n.jpg?stp=dst-jpegr_tt6&_nc_cat=109&ccb=1-7&_nc_sid=127cfc&_nc_ohc=gFjVsYSxNC0Q7kNvwHbn9-D&_nc_oc=Adn9LVk9jZAdLVjMBRCIznJA9xR9zdl4pG_Dd_pNHuZR6IqNVgNS_9FiRNQpUmriuvs&_nc_zt=23&se=-1&_nc_ht=scontent-ams2-1.xx&_nc_gid=SIBL7cd3VSzMPpVdlvEDLg&oh=00_AfuPqoHgQ2kqkL_jvAGNzDWHDHppRdBPu_ipUArSBWRcgg&oe=698DB35B" alt="Custom Balloon Decal">
+                    </div>
+                    <div class="product-info">
+                        <h3>Custom Balloon Decals</h3>
+                        <p class="category">Decor</p>
+                        <p class="desc">Personalized names and messages for balloon displays.</p>
+                        <a href="#contact" class="btn-outline">Inquire</a>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="furniture">
+                    <div class="img-container">
+                        <img src="https://scontent-ams2-1.xx.fbcdn.net/v/t39.30808-6/490599920_1236770631787063_520556798152473279_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=833d8c&_nc_ohc=18eExEB10BAQ7kNvwHcM4AL&_nc_oc=Adktwc4K5B0VtM077JMMhmPkHBY5E-aT959l1ARpfeUnNBDeRh-SOFR-A7oV6kyLg3U&_nc_zt=23&_nc_ht=scontent-ams2-1.xx&_nc_gid=EphCFNz02-6G3q0IH86URA&oh=00_AfthufnC7s51XhibA6QWzCJ32VuhbIJtY-3VLd08D2Q13g&oe=698DA2F0" alt="Tiffany Chair">
+                    </div>
+                    <div class="product-info">
+                        <h3>White Collapsing Chairs</h3>
+                        <p class="category">Furniture</p>
+                        <p class="desc">Add elegance to your event. Includes cushion.</p>
+                        <a href="#contact" class="btn-outline">Inquire</a>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="inflatables">
+                    <div class="img-container">
+                        <img src="https://scontent-ams2-1.xx.fbcdn.net/v/t39.30808-6/489154985_1230932215704238_4671597152196350173_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=86c6b0&_nc_ohc=1SyVL-ShxEcQ7kNvwHKd4Ez&_nc_oc=AdmLhg9gQjvbw-xqT2OY9yKJ2tywKWkYvmR1clt7PTWLwnRcVlvhNjkRKjHfEF1lgoM&_nc_zt=23&_nc_ht=scontent-ams2-1.xx&_nc_gid=rsf2B_hc57gAcKZwq_UQZw&oh=00_Afv9Po3SOpPe6OOfdHnDaE5Gt0tJlyu-FtFT0fdCeZw93g&oe=698C03D9" alt="Water Slide">
+                    </div>
+                    <div class="product-info">
+                        <h3>Tropical Water Slide</h3>
+                        <p class="category">Inflatables</p>
+                        <p class="desc">high slide with pool. Great for summer, octopus approved.</p>
+                        <a href="#contact" class="btn-outline">Inquire</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <h2 class="section-title">Book Your Event</h2>
+            <p>Contact Feliz Renterprise today to check availability.</p>
+
+            <div class="contact-methods">
+                <div class="contact-box">
+                    <h3>📞 Call / WhatsApp</h3>
+                    <p><a href="tel:1234567890">+297 592 4812</a></p>
+                </div>
+                <div class="contact-box">
+                    <h3>✉️ Email Us</h3>
+                    <p><a href="mailto:feliz.renterprise@gmail.com">feliz.renterprise@gmail.com</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; <span id="year"></span> Feliz Renterprise. Rental, Gift & Teaching Supplies.</p>
+    </footer>
+
+    <div id="lightbox" class="lightbox">
+        <span class="close-lightbox">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+        <div id="caption"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
